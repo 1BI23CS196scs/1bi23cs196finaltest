@@ -17,7 +17,7 @@ pipeline {
 	}
 	stage('Run Application') {
 		steps {
-			sh 'java -jar target/bit1bi23cs196-1.0-SNAPSHOT.jar'
+			sh 'java -jar target/1bi23cs196finaltest-1.0-SNAPSHOT.jar'
 		}
 	}
  }
